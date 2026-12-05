@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .bob { animation: bob 4s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .blink { animation: blink 5s infinite; }
+  @keyframes blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .ping { animation: ping 2.4s ease-out infinite; }
+  @keyframes ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .caret { animation: caret 1s steps(1) infinite; }
+  @keyframes caret { 50% { opacity:0 } }
+  .in { animation: in .6s ease both; }
+  @keyframes in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .flow { stroke-dasharray:4 7; animation: flow 3s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset:-44; } }
+</style>
+<defs><radialGradient id="bg" cx="80%" cy="20%" r="90%"><stop offset="0" stop-color="#0f1a22"/><stop offset="1" stop-color="#05070a"/></radialGradient></defs>
+<rect width="1200" height="292" rx="14" fill="url(#bg)" stroke="#16222b"/>
+<text x="40" y="44" font-size="15" fill="#5eead4">// loaded.modules</text><line x1="40" y1="58" x2="1160" y2="58" stroke="#5eead4" stroke-opacity=".15"/>
+<text x="40" y="122" font-size="14" fill="#5eead4">core/</text><g class="in" style="animation-delay:0.15s">
+  <rect x="150" y="100" width="63" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="165" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:0.00s"/>
+  <text x="176" y="122" font-size="15" fill="#e6f1f5">PHP</text></g><g class="in" style="animation-delay:0.23s">
+  <rect x="224.8" y="100" width="101" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="239.8" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:0.37s"/>
+  <text x="250.8" y="122" font-size="15" fill="#e6f1f5">Laravel</text></g><g class="in" style="animation-delay:0.31s">
+  <rect x="338.0" y="100" width="92" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="353.0" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:0.74s"/>
+  <text x="364.0" y="122" font-size="15" fill="#e6f1f5">Python</text></g><g class="in" style="animation-delay:0.39s">
+  <rect x="441.6" y="100" width="130" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="456.6" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:1.11s"/>
+  <text x="467.6" y="122" font-size="15" fill="#e6f1f5">JavaScript</text></g><g class="in" style="animation-delay:0.47s">
+  <rect x="583.6" y="100" width="92" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="598.6" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:1.48s"/>
+  <text x="609.6" y="122" font-size="15" fill="#e6f1f5">Vue.js</text></g><g class="in" style="animation-delay:0.55s">
+  <rect x="687.2" y="100" width="63" height="34" rx="8" fill="#0a1116" stroke="#5eead4" stroke-opacity=".45"/>
+  <circle cx="702.2" cy="117" r="3.5" fill="#5eead4" class="ping" style="animation-delay:1.85s"/>
+  <text x="713.2" y="122" font-size="15" fill="#e6f1f5">SQL</text></g><text x="40" y="178" font-size="14" fill="#a78bfa">ai/</text><g class="in" style="animation-delay:0.63s">
+  <rect x="150" y="156" width="111" height="34" rx="8" fill="#0a1116" stroke="#a78bfa" stroke-opacity=".45"/>
+  <circle cx="165" cy="173" r="3.5" fill="#a78bfa" class="ping" style="animation-delay:2.22s"/>
+  <text x="176" y="178" font-size="15" fill="#e6f1f5">LLM APIs</text></g><g class="in" style="animation-delay:0.71s">
+  <rect x="272.8" y="156" width="120" height="34" rx="8" fill="#0a1116" stroke="#a78bfa" stroke-opacity=".45"/>
+  <circle cx="287.8" cy="173" r="3.5" fill="#a78bfa" class="ping" style="animation-delay:0.19s"/>
+  <text x="298.8" y="178" font-size="15" fill="#e6f1f5">AI Agents</text></g><g class="in" style="animation-delay:0.79s">
+  <rect x="405.2" y="156" width="207" height="34" rx="8" fill="#0a1116" stroke="#a78bfa" stroke-opacity=".45"/>
+  <circle cx="420.2" cy="173" r="3.5" fill="#a78bfa" class="ping" style="animation-delay:0.56s"/>
+  <text x="431.2" y="178" font-size="15" fill="#e6f1f5">Structured Outputs</text></g><g class="in" style="animation-delay:0.87s">
+  <rect x="624.0" y="156" width="168" height="34" rx="8" fill="#0a1116" stroke="#a78bfa" stroke-opacity=".45"/>
+  <circle cx="639.0" cy="173" r="3.5" fill="#a78bfa" class="ping" style="animation-delay:0.93s"/>
+  <text x="650.0" y="178" font-size="15" fill="#e6f1f5">LLM Evaluation</text></g><g class="in" style="animation-delay:0.95s">
+  <rect x="804.4" y="156" width="140" height="34" rx="8" fill="#0a1116" stroke="#a78bfa" stroke-opacity=".45"/>
+  <circle cx="819.4" cy="173" r="3.5" fill="#a78bfa" class="ping" style="animation-delay:1.30s"/>
+  <text x="830.4" y="178" font-size="15" fill="#e6f1f5">Turkish NLP</text></g><text x="40" y="234" font-size="14" fill="#f472b6">tools/</text><g class="in" style="animation-delay:1.03s">
+  <rect x="150" y="212" width="82" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="165" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:1.67s"/>
+  <text x="176" y="234" font-size="15" fill="#e6f1f5">MySQL</text></g><g class="in" style="animation-delay:1.11s">
+  <rect x="244.0" y="212" width="92" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="259.0" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:2.04s"/>
+  <text x="270.0" y="234" font-size="15" fill="#e6f1f5">SQLite</text></g><g class="in" style="animation-delay:1.19s">
+  <rect x="347.6" y="212" width="130" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="362.6" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:0.01s"/>
+  <text x="373.6" y="234" font-size="15" fill="#e6f1f5">Inertia.js</text></g><g class="in" style="animation-delay:1.27s">
+  <rect x="489.6" y="212" width="111" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="504.6" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:0.38s"/>
+  <text x="515.6" y="234" font-size="15" fill="#e6f1f5">Tailwind</text></g><g class="in" style="animation-delay:1.35s">
+  <rect x="612.4" y="212" width="63" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="627.4" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:0.75s"/>
+  <text x="638.4" y="234" font-size="15" fill="#e6f1f5">Git</text></g><g class="in" style="animation-delay:1.43s">
+  <rect x="687.1999999999999" y="212" width="120" height="34" rx="8" fill="#0a1116" stroke="#f472b6" stroke-opacity=".45"/>
+  <circle cx="702.1999999999999" cy="229" r="3.5" fill="#f472b6" class="ping" style="animation-delay:1.12s"/>
+  <text x="713.1999999999999" y="234" font-size="15" fill="#e6f1f5">REST APIs</text></g>
+</svg>

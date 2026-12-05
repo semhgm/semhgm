@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="210" viewBox="0 0 390 210">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .bob { animation: bob 4s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .blink { animation: blink 5s infinite; }
+  @keyframes blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .ping { animation: ping 2.4s ease-out infinite; }
+  @keyframes ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .caret { animation: caret 1s steps(1) infinite; }
+  @keyframes caret { 50% { opacity:0 } }
+  .in { animation: in .6s ease both; }
+  @keyframes in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .flow { stroke-dasharray:4 7; animation: flow 3s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset:-44; } }
+</style>
+<defs><radialGradient id="bg" cx="80%" cy="20%" r="90%"><stop offset="0" stop-color="#0f1a22"/><stop offset="1" stop-color="#05070a"/></radialGradient></defs>
+<rect width="390" height="210" rx="14" fill="url(#bg)" stroke="#16222b"/>
+
+
+  <g transform="translate(345 52) scale(0.62)">
+    <g class="bob" style="animation-delay:0.0s">
+      <line x1="0" y1="-24" x2="0" y2="-36" stroke="#5eead4" stroke-width="1.5" opacity=".7"/>
+      <circle cx="0" cy="-39" r="3" fill="#5eead4" class="ping" style="animation-delay:0.0s"/>
+      <rect x="-28" y="-24" width="56" height="44" rx="10" fill="#0a1116" stroke="#5eead4" stroke-width="1.6"/>
+      <rect x="-33" y="-8" width="5" height="12" rx="2" fill="#5eead4" opacity=".5"/>
+      <rect x="28" y="-8" width="5" height="12" rx="2" fill="#5eead4" opacity=".5"/>
+      <g fill="#5eead4" class="blink" style="animation-delay:0.00s;transform-origin:0 -3px"><rect x="-15" y="-5" width="10" height="5" rx="1"/><rect x="5" y="-5" width="10" height="5" rx="1"/></g>
+      <g stroke="#5eead4" stroke-width="1.6" opacity=".55">
+        <line x1="-10" y1="9" x2="-5" y2="9"/><line x1="-2" y1="9" x2="2" y2="9"/><line x1="5" y1="9" x2="10" y2="9"/>
+      </g>
+    </g>
+  </g>
+<text x="24" y="52" font-size="11" fill="#8aa4b1" letter-spacing="2">PROJECT_01</text>
+
+<text x="24" y="82" font-size="21" font-weight="700" fill="#e6f1f5">AIBrokers</text>
+<text x="24" y="112" font-size="13" fill="#8aa4b1">Multi-agent LLM trading system with</text>
+<text x="24" y="131" font-size="13" fill="#8aa4b1">JSON outputs &amp; rule-based fallbacks.</text>
+<rect x="24" y="150" width="66" height="24" rx="6" fill="none" stroke="#5eead4" stroke-opacity=".5"/><text x="33" y="166" font-size="12" fill="#5eead4">Python</text><rect x="98" y="150" width="50" height="24" rx="6" fill="none" stroke="#5eead4" stroke-opacity=".5"/><text x="107" y="166" font-size="12" fill="#5eead4">Groq</text><rect x="156" y="150" width="66" height="24" rx="6" fill="none" stroke="#5eead4" stroke-opacity=".5"/><text x="165" y="166" font-size="12" fill="#5eead4">SQLite</text>
+<text x="366" y="194" text-anchor="end" font-size="12" fill="#5eead4">open repo →</text>
+</svg>
