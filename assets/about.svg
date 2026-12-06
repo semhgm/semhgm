@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .ab-bob { animation: ab-bob 4s ease-in-out infinite; }
+  @keyframes ab-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .ab-blink { animation: ab-blink 5s infinite; }
+  @keyframes ab-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .ab-ping { animation: ab-ping 2.4s ease-out infinite; }
+  @keyframes ab-ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .ab-caret { animation: ab-caret 1s steps(1) infinite; }
+  @keyframes ab-caret { 50% { opacity:0 } }
+  .ab-in { animation: ab-in .6s ease both; }
+  @keyframes ab-in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .ab-flow { stroke-dasharray:4 7; animation: ab-flow 3s linear infinite; }
+  @keyframes ab-flow { to { stroke-dashoffset:-44; } }
+</style>
+
+
+<rect width="1200" height="360" rx="14" fill="#141413"/>
+<text x="40" y="44" font-size="15" fill="#8A8984">// about.operator</text><line x1="40" y1="58" x2="1160" y2="58" stroke="#2A2A27"/>
+
+  <g transform="translate(150 200) scale(2.0)">
+    <g class="ab-bob" style="animation-delay:0s">
+      <line x1="0" y1="-24" x2="0" y2="-36" stroke="#8697E9" stroke-opacity=".7" stroke-width="1.5"/>
+      <circle cx="0" cy="-39" r="3" fill="#8697E9" fill-opacity=".7" class="ab-ping" style="animation-delay:0s"/>
+      <rect x="-28" y="-24" width="56" height="44" rx="10" fill="#1A1A18" stroke="#8697E9" stroke-opacity=".7" stroke-width="1.6"/>
+      <rect x="-33" y="-8" width="5" height="12" rx="2" fill="#8697E9" fill-opacity=".7" opacity=".5"/>
+      <rect x="28" y="-8" width="5" height="12" rx="2" fill="#8697E9" fill-opacity=".7" opacity=".5"/>
+      <g fill="#8697E9" fill-opacity=".7" class="ab-blink" style="animation-delay:0.00s;transform-origin:0 -3px"><rect x="-15" y="-5" width="10" height="5" rx="1"/><rect x="5" y="-5" width="10" height="5" rx="1"/></g>
+      <g stroke="#8697E9" stroke-opacity=".7" stroke-width="1.6">
+        <line x1="-10" y1="9" x2="-5" y2="9"/><line x1="-2" y1="9" x2="2" y2="9"/><line x1="5" y1="9" x2="10" y2="9"/>
+      </g>
+    </g>
+  </g>
+<text x="150" y="300" text-anchor="middle" font-size="12" fill="#8A8984" letter-spacing="3">OPERATOR</text>
+<line x1="250" y1="80" x2="250" y2="347" stroke="#2A2A27"/>
+<text class="ab-in" style="animation-delay:0.30s" x="300" y="104" font-size="17"><tspan fill="#8697E9">$ </tspan><tspan fill="#E6E5E0">cat operator.json</tspan></text><text class="ab-in" style="animation-delay:0.55s" x="300" y="131" font-size="17"><tspan fill="#E6E5E0"></tspan><tspan fill="#8A8984">{</tspan></text><text class="ab-in" style="animation-delay:0.80s" x="300" y="158" font-size="17"><tspan fill="#E6E5E0">  &quot;name&quot;: </tspan><tspan fill="#8697E9">&quot;Semih Gümüş&quot;,</tspan></text><text class="ab-in" style="animation-delay:1.05s" x="300" y="185" font-size="17"><tspan fill="#E6E5E0">  &quot;role&quot;: </tspan><tspan fill="#8697E9">&quot;Software Engineer → AI Engineer&quot;,</tspan></text><text class="ab-in" style="animation-delay:1.30s" x="300" y="212" font-size="17"><tspan fill="#E6E5E0">  &quot;focus&quot;: </tspan><tspan fill="#8697E9">[&quot;AI agents&quot;, &quot;LLM evaluation&quot;, &quot;Laravel&quot;],</tspan></text><text class="ab-in" style="animation-delay:1.55s" x="300" y="239" font-size="17"><tspan fill="#E6E5E0">  &quot;now&quot;: </tspan><tspan fill="#8697E9">&quot;Building Depolama.org @ Pratik Depo&quot;,</tspan></text><text class="ab-in" style="animation-delay:1.80s" x="300" y="266" font-size="17"><tspan fill="#E6E5E0">  &quot;based_in&quot;: </tspan><tspan fill="#8697E9">&quot;Elazığ, Türkiye&quot;,</tspan></text><text class="ab-in" style="animation-delay:2.05s" x="300" y="293" font-size="17"><tspan fill="#E6E5E0">  &quot;status&quot;: </tspan><tspan fill="#8697E9">&quot;open to opportunities&quot;</tspan></text><text class="ab-in" style="animation-delay:2.30s" x="300" y="320" font-size="17"><tspan fill="#E6E5E0"></tspan><tspan fill="#8A8984">}</tspan></text>
+<text class="ab-in" style="animation-delay:2.55s" x="300" y="347" font-size="17" fill="#8697E9">$ <tspan class="ab-caret">█</tspan></text>
+</svg>

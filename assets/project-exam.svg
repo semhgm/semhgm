@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="210" viewBox="0 0 390 210">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .p4-bob { animation: p4-bob 4s ease-in-out infinite; }
+  @keyframes p4-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .p4-blink { animation: p4-blink 5s infinite; }
+  @keyframes p4-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .p4-ping { animation: p4-ping 2.4s ease-out infinite; }
+  @keyframes p4-ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .p4-caret { animation: p4-caret 1s steps(1) infinite; }
+  @keyframes p4-caret { 50% { opacity:0 } }
+  .p4-in { animation: p4-in .6s ease both; }
+  @keyframes p4-in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .p4-flow { stroke-dasharray:4 7; animation: p4-flow 3s linear infinite; }
+  @keyframes p4-flow { to { stroke-dashoffset:-44; } }
+</style>
+
+
+<rect width="390" height="210" rx="14" fill="#1A1A18" stroke="#262624"/><line x1="14" y1="1.5" x2="376" y2="1.5" stroke="#FFFFFF" stroke-opacity=".04"/>
+
+
+  <g transform="translate(345 52) scale(0.62)">
+    <g class="p4-bob" style="animation-delay:0.7s">
+      <line x1="0" y1="-24" x2="0" y2="-36" stroke="#8697E9" stroke-opacity=".7" stroke-width="1.5"/>
+      <circle cx="0" cy="-39" r="3" fill="#8697E9" fill-opacity=".7" class="p4-ping" style="animation-delay:0.7s"/>
+      <rect x="-28" y="-24" width="56" height="44" rx="10" fill="#1A1A18" stroke="#8697E9" stroke-opacity=".7" stroke-width="1.6"/>
+      <rect x="-33" y="-8" width="5" height="12" rx="2" fill="#8697E9" fill-opacity=".7" opacity=".5"/>
+      <rect x="28" y="-8" width="5" height="12" rx="2" fill="#8697E9" fill-opacity=".7" opacity=".5"/>
+      <g fill="#8697E9" fill-opacity=".7" class="p4-blink" style="animation-delay:1.19s;transform-origin:0 -3px"><circle cx="-9" cy="-3" r="3.5"/><circle cx="9" cy="-3" r="3.5"/></g>
+      <g stroke="#8697E9" stroke-opacity=".7" stroke-width="1.6">
+        <line x1="-10" y1="9" x2="-5" y2="9"/><line x1="-2" y1="9" x2="2" y2="9"/><line x1="5" y1="9" x2="10" y2="9"/>
+      </g>
+    </g>
+  </g>
+<text x="24" y="52" font-size="11" fill="#8A8984" letter-spacing="2">PROJECT_02</text>
+
+<text x="24" y="82" font-size="21" font-weight="700" fill="#F4F3EF">AI Exam Assistant</text>
+<text x="24" y="112" font-size="13" fill="#A3A29C">Exam platform with AI recommendations</text>
+<text x="24" y="131" font-size="13" fill="#A3A29C">and multi-role access.</text>
+<rect x="24" y="150" width="74" height="24" rx="6" fill="none" stroke="#2A2A27"/><text x="33" y="166" font-size="12" fill="#A3A29C">Laravel</text><rect x="106" y="150" width="58" height="24" rx="6" fill="none" stroke="#2A2A27"/><text x="115" y="166" font-size="12" fill="#A3A29C">Vue 3</text><rect x="172" y="150" width="66" height="24" rx="6" fill="none" stroke="#2A2A27"/><text x="181" y="166" font-size="12" fill="#A3A29C">OpenAI</text>
+<text x="366" y="194" text-anchor="end" font-size="12" fill="#8697E9">open repo →</text>
+</svg>

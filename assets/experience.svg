@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .ex-bob { animation: ex-bob 4s ease-in-out infinite; }
+  @keyframes ex-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .ex-blink { animation: ex-blink 5s infinite; }
+  @keyframes ex-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .ex-ping { animation: ex-ping 2.4s ease-out infinite; }
+  @keyframes ex-ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .ex-caret { animation: ex-caret 1s steps(1) infinite; }
+  @keyframes ex-caret { 50% { opacity:0 } }
+  .ex-in { animation: ex-in .6s ease both; }
+  @keyframes ex-in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .ex-flow { stroke-dasharray:4 7; animation: ex-flow 3s linear infinite; }
+  @keyframes ex-flow { to { stroke-dashoffset:-44; } }
+</style>
+
+
+<rect width="1200" height="456" rx="14" fill="#141413"/>
+<text x="40" y="44" font-size="15" fill="#8A8984">// mission.log</text><line x1="40" y1="58" x2="1160" y2="58" stroke="#2A2A27"/>
+<line x1="330" y1="110" x2="330" y2="386" stroke="#2A2A27" stroke-width="1.5" class="ex-flow"/><circle r="3" fill="#8697E9" opacity=".3"><animateMotion dur="3.5s" repeatCount="indefinite" path="M330,386 L330,110"/></circle><g class="ex-in" style="animation-delay:0.20s">
+  <text x="294" y="115" text-anchor="end" font-size="14" fill="#A3A29C">Nov 2026 — now</text>
+  <circle cx="330" cy="110" r="13" fill="none" stroke="#8697E9" stroke-opacity=".3" class="ex-ping"/><circle cx="330" cy="110" r="6" fill="#141413" stroke="#8697E9" stroke-width="2"/><circle cx="330" cy="110" r="2.5" fill="#8697E9"/>
+  <text x="366" y="110" font-size="18" fill="#F4F3EF" font-weight="700">Software Engineering Intern<tspan fill="#8697E9" font-weight="400">  @ Pratik Depo</tspan></text>
+  <text x="366" y="136" font-size="14" fill="#A3A29C">Building Depolama.org — an AI agent collects &amp; normalizes storage pricing.</text>
+  <text x="366" y="84" font-size="11" fill="#8A8984" letter-spacing="2"><tspan fill="#8697E9">●</tspan> ACTIVE</text>
+</g><g class="ex-in" style="animation-delay:0.55s">
+  <text x="294" y="207" text-anchor="end" font-size="14" fill="#A3A29C">2026</text>
+  <circle cx="330" cy="202" r="6" fill="#141413" stroke="#8697E9" stroke-width="2"/><circle cx="330" cy="202" r="2.5" fill="#8697E9"/>
+  <text x="366" y="202" font-size="18" fill="#F4F3EF" font-weight="700">Technical Lead (volunteer)<tspan fill="#8697E9" font-weight="400">  @ AgentIntent</tspan></text>
+  <text x="366" y="228" font-size="14" fill="#A3A29C">Conduct-assurance engine that measures how customer-facing AI agents behave.</text>
+  
+</g><g class="ex-in" style="animation-delay:0.90s">
+  <text x="294" y="299" text-anchor="end" font-size="14" fill="#A3A29C">Feb 2026 — Sep 2026</text>
+  <circle cx="330" cy="294" r="6" fill="#141413" stroke="#8697E9" stroke-width="2"/><circle cx="330" cy="294" r="2.5" fill="#8697E9"/>
+  <text x="366" y="294" font-size="18" fill="#F4F3EF" font-weight="700">Full-Stack Laravel Developer<tspan fill="#8697E9" font-weight="400">  @ Codmine</tspan></text>
+  <text x="366" y="320" font-size="14" fill="#A3A29C">Reading-exercise products for students, incl. a panel integrated with MEB.</text>
+  
+</g><g class="ex-in" style="animation-delay:1.25s">
+  <text x="294" y="391" text-anchor="end" font-size="14" fill="#A3A29C">Jan 2025 — Feb 2026</text>
+  <circle cx="330" cy="386" r="6" fill="#141413" stroke="#8697E9" stroke-width="2"/><circle cx="330" cy="386" r="2.5" fill="#8697E9"/>
+  <text x="366" y="386" font-size="18" fill="#F4F3EF" font-weight="700">Full-Stack Laravel Developer<tspan fill="#8697E9" font-weight="400">  @ Fırat University · DDYO</tspan></text>
+  <text x="366" y="412" font-size="14" fill="#A3A29C">Laravel + Vue systems serving 45,000+ users.</text>
+  
+</g>
+</svg>

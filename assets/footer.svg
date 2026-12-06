@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .ft-bob { animation: ft-bob 4s ease-in-out infinite; }
+  @keyframes ft-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+  .ft-blink { animation: ft-blink 5s infinite; }
+  @keyframes ft-blink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  .ft-ping { animation: ft-ping 2.4s ease-out infinite; }
+  @keyframes ft-ping { 0% { opacity:1 } 60% { opacity:.15 } 100% { opacity:1 } }
+  .ft-caret { animation: ft-caret 1s steps(1) infinite; }
+  @keyframes ft-caret { 50% { opacity:0 } }
+  .ft-in { animation: ft-in .6s ease both; }
+  @keyframes ft-in { from { opacity:0; transform: translateX(-6px) } to { opacity:1; transform: translateX(0) } }
+  .ft-flow { stroke-dasharray:4 7; animation: ft-flow 3s linear infinite; }
+  @keyframes ft-flow { to { stroke-dashoffset:-44; } }
+</style>
+
+
+<rect width="1200" height="150" rx="14" fill="#141413"/>
+
+<line x1="40" y1="75" x2="1160" y2="75" stroke="#2A2A27" class="ft-flow"/>
+<circle r="3" fill="#8697E9" opacity=".3"><animateMotion dur="5s" repeatCount="indefinite" path="M40,75 L1160,75"/></circle>
+<rect x="350.0" y="52" width="500" height="46" rx="10" fill="#1A1A18" stroke="#262624"/><line x1="360" y1="53.5" x2="840" y2="53.5" stroke="#FFFFFF" stroke-opacity=".04"/>
+<circle cx="378.0" cy="75" r="5" fill="#8697E9" class="ft-ping"/>
+<text x="610.0" y="81" text-anchor="middle" font-size="16" fill="#E6E5E0">channel open · semihgms65@gmail.com<tspan class="ft-caret" fill="#8697E9"> █</tspan></text>
+</svg>
